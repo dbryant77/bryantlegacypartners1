@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bryant Legacy Partners | Long-Term Ownership for Enduring Businesses</title>
+  <meta name="description" content="Bryant Legacy Partners is a self-funded search firm focused on acquiring, operating, growing, and holding one enduring small business while preserving the founder's legacy." />
+  <style>
+    :root {
+      --navy: #102033;
+      --green: #254d3b;
+      --beige: #f6f1e8;
+      --light: #fbfaf7;
+      --gray: #667085;
+      --dark: #1f2933;
+      --border: #e5e1d8;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--dark);
+      background: var(--light);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(251, 250, 247, 0.95);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(10px);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 0;
+    }
+
+    .logo {
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--navy);
+      font-size: 1.05rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      font-size: 0.92rem;
+      color: var(--dark);
+    }
+
+    .nav-links a:hover {
+      color: var(--green);
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--green);
+      color: var(--white);
+      padding: 12px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: 0.2s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-1px);
+      background: #1d3d2f;
+    }
+
+    .button.secondary {
+      background: transparent;
+      color: var(--green);
+      border: 1px solid var(--green);
+    }
+
+    section {
+      padding: 88px 0;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--beige), var(--light));
+      padding: 110px 0 90px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      color: var(--green);
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      margin-bottom: 16px;
+    }
+
+    h1, h2, h3 {
+      color: var(--navy);
+      line-height: 1.15;
+    }
+
+    h1 {
+      font-size: clamp(2.6rem, 6vw, 4.8rem);
+      letter-spacing: -0.045em;
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      letter-spacing: -0.035em;
+      margin-bottom: 18px;
+    }
+
+    h3 {
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+    }
+
+    .lead {
+      font-size: 1.18rem;
+      color: var(--gray);
+      max-width: 680px;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .hero-card {
+      background: var(--navy);
+      color: var(--white);
+      padding: 34px;
+      border-radius: 28px;
+      box-shadow: 0 24px 60px rgba(16, 32, 51, 0.18);
+    }
+
+    .hero-card h3 {
+      color: var(--white);
+      font-size: 1.4rem;
+      margin-bottom: 14px;
+    }
+
+    .hero-card p {
+      color: #d7dee8;
+      margin-bottom: 18px;
+    }
+
+    .hero-card ul {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .hero-card li {
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      padding-top: 12px;
+      color: #eef2f5;
+    }
+
+    .trust-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 54px;
+    }
+
+    .trust-item {
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+      color: var(--navy);
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .section-intro {
+      max-width: 760px;
+      margin-bottom: 38px;
+    }
+
+    .section-intro p {
+      color: var(--gray);
+      font-size: 1.05rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: 0 12px 30px rgba(16, 32, 51, 0.05);
+    }
+
+    .card p, .card li {
+      color: var(--gray);
+    }
+
+    .criteria-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .criteria-item {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 26px;
+    }
+
+    .criteria-item ul {
+      padding-left: 20px;
+      color: var(--gray);
+    }
+
+    .dark-section {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .dark-section h2, .dark-section h3 {
+      color: var(--white);
+    }
+
+    .dark-section p, .dark-section li {
+      color: #d7dee8;
+    }
+
+    .dark-section .card {
+      background: rgba(255, 255, 255, 0.06);
+      border-color: rgba(255, 255, 255, 0.14);
+      box-shadow: none;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 52px;
+      align-items: start;
+    }
+
+    .about-box {
+      background: var(--beige);
+      border-radius: 26px;
+      padding: 34px;
+      border: 1px solid var(--border);
+    }
+
+    .contact-panel {
+      background: var(--green);
+      color: var(--white);
+      border-radius: 30px;
+      padding: 42px;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .contact-panel h2 {
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+
+    .contact-panel p {
+      color: #e5eee8;
+    }
+
+    .contact-links {
+      display: grid;
+      gap: 12px;
+    }
+
+    .contact-links a {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 18px;
+      padding: 14px 16px;
+      color: var(--white);
+      font-weight: 700;
+    }
+
+    footer {
+      padding: 30px 0;
+      border-top: 1px solid var(--border);
+      color: var(--gray);
+      font-size: 0.92rem;
+    }
+
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 860px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero-grid,
+      .split,
+      .contact-panel {
+        grid-template-columns: 1fr;
+      }
+
+      .trust-bar,
+      .cards,
+      .criteria-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 64px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#home" class="logo">Bryant Legacy Partners</a>
+        <div class="nav-links">
+          <a href="#criteria">Criteria</a>
+          <a href="#sellers">Sellers</a>
+          <a href="#investors">Investors</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">Self-Funded Search · Long-Term Ownership</div>
+            <h1>Preserving legacy while building the next chapter.</h1>
+            <p class="lead">Bryant Legacy Partners seeks to acquire, operate, grow, and hold one enduring small business. We are focused on thoughtful ownership, founder legacy, employee continuity, and sustainable growth.</p>
+            <div class="hero-actions">
+              <a class="button" href="https://calendly.com/dominiquel-bryant" target="_blank" rel="noopener">Schedule a Conversation</a>
+              <a class="button secondary" href="#criteria">View Search Criteria</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <h3>A succession-minded buyer</h3>
+            <p>We are not looking for a quick flip. We are looking for one exceptional company where the founder’s legacy can be protected and the business can continue to grow.</p>
+            <ul>
+              <li>Founder-friendly transition approach</li>
+              <li>Operator-led, self-funded search</li>
+              <li>Long-term hold orientation</li>
+              <li>Focused on people, customers, and continuity</li>
+            </ul>
+          </div>
+        </div>
+        <div class="trust-bar">
+          <div class="trust-item">Legacy Preservation</div>
+          <div class="trust-item">Long-Term Hold</div>
+          <div class="trust-item">Responsible Growth</div>
+          <div class="trust-item">Founder Respect</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="criteria">
+      <div class="container">
+        <div class="section-intro">
+          <div class="eyebrow">Search Criteria</div>
+          <h2>Seeking one durable business with a strong foundation.</h2>
+          <p>We are focused on companies with consistent performance, loyal customers, capable employees, and an owner who cares deeply about the future of the business after transition.</p>
+        </div>
+        <div class="criteria-grid">
+          <div class="criteria-item">
+            <h3>Business Profile</h3>
+            <ul>
+              <li>Founder-owned or family-owned business</li>
+              <li>Durable service-based company</li>
+              <li>Recurring or repeat customer revenue preferred</li>
+              <li>Strong reputation in its market</li>
+            </ul>
+          </div>
+          <div class="criteria-item">
+            <h3>Financial Profile</h3>
+            <ul>
+              <li>Profitable with stable cash flow</li>
+              <li>Meaningful owner earnings or EBITDA</li>
+              <li>Low to moderate capital expenditure needs</li>
+              <li>Room for operational and sales growth</li>
+            </ul>
+          </div>
+          <div class="criteria-item">
+            <h3>Industries of Interest</h3>
+            <ul>
+              <li>Education and workforce training</li>
+              <li>IT services and cybersecurity</li>
+              <li>Skilled trades and essential services</li>
+              <li>B2B services with mission-critical value</li>
+            </ul>
+          </div>
+          <div class="criteria-item">
+            <h3>Owner Situation</h3>
+            <ul>
+              <li>Retirement or succession planning</li>
+              <li>Desire to protect employees and customers</li>
+              <li>Openness to a thoughtful transition period</li>
+              <li>Interest in preserving the company’s legacy</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sellers" class="dark-section">
+      <div class="container">
+        <div class="section-intro">
+          <div class="eyebrow">Seller Transition</div>
+          <h2>A respectful path for founders considering what comes next.</h2>
+          <p>For many owners, selling a business is not only a financial decision. It is a people decision, a legacy decision, and a trust decision.</p>
+        </div>
+        <div class="cards">
+          <div class="card">
+            <h3>Preserve the Legacy</h3>
+            <p>We seek to understand what made the company special and protect the values, customer relationships, and reputation the founder spent years building.</p>
+          </div>
+          <div class="card">
+            <h3>Support the Team</h3>
+            <p>Employees are central to continuity. Our approach prioritizes communication, stability, and development opportunities for the people already inside the business.</p>
+          </div>
+          <div class="card">
+            <h3>Transition Thoughtfully</h3>
+            <p>We are open to transition structures that allow the owner to step away over time while ensuring customers, employees, and operations remain supported.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="investors">
+      <div class="container">
+        <div class="split">
+          <div class="section-intro">
+            <div class="eyebrow">Investors</div>
+            <h2>Partnering around disciplined acquisition and hands-on operation.</h2>
+            <p>Bryant Legacy Partners is pursuing a self-funded search with a focus on one high-quality acquisition. We are seeking aligned capital partners, lenders, advisors, and operators who value prudent underwriting and long-term company building.</p>
+          </div>
+          <div class="cards" style="grid-template-columns: 1fr;">
+            <div class="card">
+              <h3>Investment Approach</h3>
+              <p>We prioritize durable cash flow, downside protection, and clear growth levers over speculative turnarounds or overly aggressive financial engineering.</p>
+            </div>
+            <div class="card">
+              <h3>Operating Orientation</h3>
+              <p>The goal is to step into day-to-day leadership, respect what already works, and build systems that support sustainable growth.</p>
+            </div>
+            <div class="card">
+              <h3>Alignment</h3>
+              <p>We seek partners who believe in patient ownership, ethical dealmaking, and preserving the trust built by the founder.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="split">
+          <div class="about-box">
+            <div class="eyebrow">About</div>
+            <h2>Dom Bryant</h2>
+            <p>Dom Bryant is a self-funded searcher focused on acquiring and operating one enduring small business. His search is grounded in stewardship, responsible growth, and the belief that business ownership can create stability for employees, families, and communities.</p>
+            <br />
+            <p>With experience and interest across education, cybersecurity, workforce development, and service-based businesses, Dom is focused on partnering with a founder who wants to protect what they built while positioning the company for its next stage of growth.</p>
+          </div>
+          <div>
+            <h2>Operating Principles</h2>
+            <div class="cards" style="grid-template-columns: 1fr; margin-top: 22px;">
+              <div class="card">
+                <h3>Stewardship First</h3>
+                <p>Respect the founder’s work, protect the company’s reputation, and make decisions with a long-term view.</p>
+              </div>
+              <div class="card">
+                <h3>People and Process</h3>
+                <p>Invest in employees, document what works, and strengthen systems without disrupting the culture that made the business successful.</p>
+              </div>
+              <div class="card">
+                <h3>Responsible Growth</h3>
+                <p>Grow through better execution, stronger sales processes, customer service, and operational discipline.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-panel">
+          <div>
+            <h2>Let’s start a conversation.</h2>
+            <p>If you are a business owner, broker, investor, lender, or advisor interested in connecting, please reach out.</p>
+          </div>
+          <div class="contact-links">
+            <a href="https://calendly.com/dominiquel-bryant" target="_blank" rel="noopener">Schedule via Calendly</a>
+            <a href="https://www.linkedin.com/in/dombryant/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+            <a href="mailto:dom@bryantlegacypartners.com">dom@bryantlegacypartners.com</a>
+            <a href="mailto:acquisitions@bryantlegacypartners.com">acquisitions@bryantlegacypartners.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>© 2026 Bryant Legacy Partners. All rights reserved.</span>
+      <span>Long-term ownership for enduring small businesses.</span>
+    </div>
+  </footer>
+</body>
+</html>
